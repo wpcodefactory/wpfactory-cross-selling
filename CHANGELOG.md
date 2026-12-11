@@ -8,6 +8,10 @@
 * `Fixed` for any bug fixes.
 * `Security` in case of vulnerabilities
 
+## [1.2.4] - 2026-12-11
+### Fixed
+* Dependabot alerts.
+
 ## [1.2.3] - 2026-11-26
 ### Fixed
 * My Plugins: a plugin whose free version is active next to an installed but inactive Pro showed as "Inactive". It now shows "Free" with an "Activate Pro" button.
